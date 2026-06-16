@@ -1,0 +1,6 @@
+{
+  "name": "Inner Circle",
+  "description": "A premium, futuristic, award-winning immersive landing page featuring smooth scroll animations, interactive 3D-style vector character poses, and clean editorial layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
